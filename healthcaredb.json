@@ -1,0 +1,537 @@
+[
+  {
+    "condition": "Common Cold",
+    "severity": "low",
+    "symptoms": [
+      "sneezing", "runny nose", "nose running", "blocked nose", "stuffy nose", "sore throat", "throat pain", "cold", "cough", "mild headache", "body ache", "feeling tired", "watery eyes", "low fever", "fever", "chills"
+    ],
+    "remedies": [
+      "Warm salt water gargle", "Ginger tea", "Steam inhalation", "Honey with warm water", "Turmeric kadha", "Lemon with hot water"
+    ],
+    "products": [
+      { "item": "Ginger", "buy_link": "https://www.amazon.in/s?k=ginger" },
+      { "item": "Honey", "buy_link": "https://www.amazon.in/s?k=honey" },
+      { "item": "Turmeric Powder", "buy_link": "https://www.amazon.in/s?k=turmeric+powder" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "cough more than 3 weeks", "blood in mucus", "high fever", "chest pain", "difficulty breathing"
+    ]
+  },
+  {
+    "condition": "Fever",
+    "severity": "medium",
+    "symptoms": [
+      "fever", "high temperature", "body hot", "feeling hot", "chills", "shivering", "sweating", "headache", "weakness", "feeling weak", "loss of appetite", "not feeling hungry", "dehydration", "tired"
+    ],
+    "remedies": [
+      "Lukewarm sponge bath", "Cold compress", "Vegetable soup", "Coconut water", "Hydration"
+    ],
+    "products": [
+      { "item": "Coconut Water", "buy_link": "https://www.amazon.in/s?k=coconut+water" },
+      { "item": "Thermometer", "buy_link": "https://www.amazon.in/s?k=thermometer" },
+      { "item": "Cooling Gel Pad", "buy_link": "https://www.amazon.in/s?k=cooling+gel+pad" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "fever above 103F", "lasting more than 3 days", "breathing difficulty", "seizures", "persistent vomiting"
+    ]
+  },
+  {
+    "condition": "Headache",
+    "severity": "low",
+    "symptoms": [
+      "headache", "head pain", "pain in head", "dull pain", "throbbing pain", "pressure in head", "heavy head", "neck stiffness", "light sensitivity", "noise sensitivity", "migraine", "pain behind eyes"
+    ],
+    "remedies": [
+      "Ginger tea", "Drink water", "Rest in dark room", "Cold compress", "Asafoetida water"
+    ],
+    "products": [
+      { "item": "Ginger Tea", "buy_link": "https://www.amazon.in/s?k=ginger+tea" },
+      { "item": "Asafoetida (Hing)", "buy_link": "https://www.amazon.in/s?k=asafoetida" },
+      { "item": "Pain Relief Balm", "buy_link": "https://www.amazon.in/s?k=headache+balm" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "sudden severe headache", "vision problems", "head injury", "frequent headaches"
+    ]
+  },
+  {
+    "condition": "Stomach Ache",
+    "severity": "medium",
+    "symptoms": [
+      "stomach pain", "stomach ache", "abdominal pain", "cramps", "cramping pain", "gas", "bloating", "feeling full", "nausea", "vomiting", "loose motion", "constipation"
+    ],
+    "remedies": [
+      "Ajwain water", "Warm water", "Light diet (khichdi)", "Ginger water"
+    ],
+    "products": [
+      { "item": "Ajwain Seeds", "buy_link": "https://www.amazon.in/s?k=ajwain+seeds" },
+      { "item": "Ginger Powder", "buy_link": "https://www.amazon.in/s?k=ginger+powder" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "severe pain", "pain more than 2 days", "blood in stool", "persistent vomiting"
+    ]
+  },
+  {
+    "condition": "Acidity",
+    "severity": "low",
+    "symptoms": [
+      "acidity", "burning chest", "heartburn", "chest burning", "acid reflux", "sour taste", "bitter taste", "gas", "bloating", "burping", "food coming back", "throat irritation"
+    ],
+    "remedies": [
+      "Cold milk", "Coconut water", "Fennel seeds", "Banana"
+    ],
+    "products": [
+      { "item": "Fennel Seeds (Saunf)", "buy_link": "https://www.amazon.in/s?k=fennel+seeds" },
+      { "item": "Coconut Water", "buy_link": "https://www.amazon.in/s?k=coconut+water" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "frequent acidity", "difficulty swallowing", "vomiting blood"
+    ]
+  },
+  {
+    "condition": "Indigestion",
+    "severity": "low",
+    "symptoms": [
+      "fullness", "bloating", "upper stomach pain", "nausea", "burping"
+    ],
+    "remedies": [
+      "Ajwain with salt", "Buttermilk", "Warm water", "Ginger tea"
+    ],
+    "products": [
+      { "item": "Ajwain", "buy_link": "https://www.amazon.in/s?k=ajwain" },
+      { "item": "Black Salt", "buy_link": "https://www.amazon.in/s?k=black+salt" },
+      { "item": "Ginger Tea", "buy_link": "https://www.amazon.in/s?k=ginger+tea" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "severe pain", "blood in stool", "weight loss", "lasting more than 2 weeks"
+    ]
+  },
+  {
+    "condition": "Constipation",
+    "severity": "low",
+    "symptoms": [
+      "hard stool", "straining", "bloating", "gas", "abdominal discomfort", "constipation", "difficulty passing stool", "not able to pass stool", "slow digestion"
+    ],
+    "remedies": [
+      "Warm water in morning", "Papaya", "Castor oil", "Soaked raisins"
+    ],
+    "products": [
+      { "item": "Castor Oil", "buy_link": "https://www.amazon.in/s?k=castor+oil" },
+      { "item": "Raisins (Kishmish)", "buy_link": "https://www.amazon.in/s?k=raisins" },
+      { "item": "Triphala Powder", "buy_link": "https://www.amazon.in/s?k=triphala+powder" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "lasting more than 2 weeks", "blood in stool", "severe pain"
+    ]
+  },
+  {
+    "condition": "Diarrhea",
+    "severity": "medium",
+    "symptoms": [
+      "loose stools", "watery stool", "stomach cramps", "dehydration", "weakness", "diarrhea", "loose motion", "frequent toilet", "vomiting"
+    ],
+    "remedies": [
+      "Rice water", "Banana", "Curd"
+    ],
+    "products": [
+      { "item": "ORS Sachets", "buy_link": "https://www.amazon.in/s?k=ors+powder" },
+      { "item": "Electoral Powder", "buy_link": "https://www.amazon.in/s?k=electral+powder" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "blood in stool", "high fever", "severe dehydration", "lasting more than 3 days"
+    ]
+  },
+  {
+    "condition": "Vomiting",
+    "severity": "medium",
+    "symptoms": [
+      "nausea", "stomach discomfort", "weakness", "dehydration", "dizziness"
+    ],
+    "remedies": [
+      "Lemon water", "Ginger juice", "Clove", "Small sips of water"
+    ],
+    "products": [
+      { "item": "Cloves", "buy_link": "https://www.amazon.in/s?k=cloves" },
+      { "item": "Ginger Juice", "buy_link": "https://www.amazon.in/s?k=ginger+juice" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "vomiting more than 24 hours", "blood in vomit", "severe dehydration"
+    ]
+  },
+  {
+    "condition": "Toothache",
+    "severity": "medium",
+    "symptoms": [
+      "tooth pain", "pain while chewing", "swollen gums", "sensitivity"
+    ],
+    "remedies": [
+      "Salt water rinse", "Clove oil", "Cold compress"
+    ],
+    "products": [
+      { "item": "Clove Oil", "buy_link": "https://www.amazon.in/s?k=clove+oil" },
+      { "item": "Sensodyne Toothpaste", "buy_link": "https://www.amazon.in/s?k=sensodyne" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "swelling in face", "fever", "pus discharge"
+    ]
+  },
+  {
+    "condition": "Sore Throat",
+    "severity": "low",
+    "symptoms": [
+      "throat pain", "difficulty swallowing", "dry throat", "hoarse voice", "cough"
+    ],
+    "remedies": [
+      "Salt gargle", "Turmeric milk", "Honey", "Warm water"
+    ],
+    "products": [
+      { "item": "Honey", "buy_link": "https://www.amazon.in/s?k=honey" },
+      { "item": "Turmeric", "buy_link": "https://www.amazon.in/s?k=turmeric" },
+      { "item": "Throat Lozenges", "buy_link": "https://www.amazon.in/s?k=strepsils" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "high fever", "difficulty breathing", "lasting more than 7 days"
+    ]
+  },
+  {
+    "condition": "Ear Pain",
+    "severity": "medium",
+    "symptoms": [
+      "ear pain", "hearing loss", "ear pressure", "dizziness"
+    ],
+    "remedies": [
+      "Garlic oil (external)", "Steam", "Rest", "Warm coconut oil"
+    ],
+    "products": [
+      { "item": "Garlic Oil", "buy_link": "https://www.amazon.in/s?k=garlic+oil" },
+      { "item": "Coconut Oil", "buy_link": "https://www.amazon.in/s?k=coconut+oil" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "hearing loss", "pus discharge", "severe pain"
+    ]
+  },
+  {
+    "condition": "Eye Irritation",
+    "severity": "low",
+    "symptoms": [
+      "redness", "itching", "burning", "watery eyes", "blurred vision"
+    ],
+    "remedies": [
+      "Cold water wash", "Adequate sleep", "Screen rest", "Rose water"
+    ],
+    "products": [
+      { "item": "Rose Water", "buy_link": "https://www.amazon.in/s?k=rose+water" },
+      { "item": "Eye Cooling Mask", "buy_link": "https://www.amazon.in/s?k=eye+cooling+mask" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "vision loss", "severe pain", "chemical exposure"
+    ]
+  },
+  {
+    "condition": "Muscle Pain",
+    "severity": "low",
+    "symptoms": [
+      "muscle ache", "stiffness", "cramps", "weakness"
+    ],
+    "remedies": [
+      "Warm oil massage", "Hot water bath", "Turmeric milk"
+    ],
+    "products": [
+      { "item": "Pain Relief Oil", "buy_link": "https://www.amazon.in/s?k=pain+relief+oil" },
+      { "item": "Epsom Salt", "buy_link": "https://www.amazon.in/s?k=epsom+salt" },
+      { "item": "Turmeric Milk Powder", "buy_link": "https://www.amazon.in/s?k=turmeric+latte" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "severe pain", "swelling", "dark urine"
+    ]
+  },
+  {
+    "condition": "Pimple",
+    "category": "skin",
+    "severity": "low_to_medium",
+    "symptoms": [
+      "pimple", "acne", "face pimples", "red bumps", "whiteheads", "blackheads", "pus pimples", "painful pimples", "oily skin", "face oil", "skin breakout", "zits", "swelling", "itching"
+    ],
+    "remedies": [
+      "Tulsi leaves paste + turmeric", "Neem paste", "Aloe vera gel", "Ice application", "Multani mitti + rose water"
+    ],
+    "products": [
+      { "item": "Aloe Vera Gel", "buy_link": "https://www.amazon.in/s?k=aloe+vera+gel" },
+      { "item": "Neem Powder", "buy_link": "https://www.amazon.in/s?k=neem+powder" },
+      { "item": "Multani Mitti", "buy_link": "https://www.amazon.in/s?k=multani+mitti" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "large painful cysts", "rapid spreading acne", "fever with acne"
+    ]
+  },
+  {
+    "condition": "White Hair",
+    "category": "hair",
+    "severity": "low",
+    "symptoms": [
+      "gray or white hair", "early greying", "uneven white strands", "rough hair texture", "loss of shine", "dry scalp", "itching", "hair fall"
+    ],
+    "remedies": [
+      "Mehendi + amla juice", "Curry leaves + coconut oil", "Onion juice", "Amla juice", "Black sesame seeds"
+    ],
+    "products": [
+      { "item": "Amla Juice", "buy_link": "https://www.amazon.in/s?k=amla+juice" },
+      { "item": "Henna Powder (Mehendi)", "buy_link": "https://www.amazon.in/s?k=henna+powder" },
+      { "item": "Black Sesame Seeds", "buy_link": "https://www.amazon.in/s?k=black+sesame+seeds" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "rapid whitening", "white patches on skin", "fatigue or weakness"
+    ]
+  },
+  {
+    "condition": "Hair Fall",
+    "category": "hair",
+    "severity": "medium",
+    "symptoms": [
+      "excess hair shedding", "thinning hair", "receding hairline", "widening partition", "bald patches", "hair breakage", "itchy scalp", "weak roots", "slow growth", "hair loss", "losing hair", "hair thinning", "thin hair", "bald patch", "hair breakage", "weak hair", "hair shedding", "hair coming out", "low hair volume"
+    ],
+    "remedies": [
+      "Onion juice massage", "Bhringaraj oil", "Amla juice", "Castor + coconut oil", "Warm oil massage"
+    ],
+    "products": [
+      { "item": "Onion Hair Oil", "buy_link": "https://www.amazon.in/s?k=onion+hair+oil" },
+      { "item": "Bhringaraj Oil", "buy_link": "https://www.amazon.in/s?k=bhringaraj+oil" },
+      { "item": "Castor Oil", "buy_link": "https://www.amazon.in/s?k=castor+oil" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "sudden hair loss", "hair falling in clumps", "hair loss with illness"
+    ]
+  },
+  {
+    "condition": "Dark Circles",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "dark discoloration", "puffy eyes", "tired appearance", "sunken eyes", "thin skin", "fine lines", "dry skin", "pigmentation", "dark circles", "black under eyes", "under eye darkness", "tired eyes", "eye darkness", "puffy eyes", "eye bags", "sunken eyes", "under eye swelling"
+    ],
+    "remedies": [
+      "Desi ghee", "Potato juice", "Cold cucumber", "Green tea bags", "Milk + aloe vera"
+    ],
+    "products": [
+      { "item": "Green Tea Bags", "buy_link": "https://www.amazon.in/s?k=green+tea+bags" },
+      { "item": "Under Eye Cream", "buy_link": "https://www.amazon.in/s?k=under+eye+cream" },
+      { "item": "Desi Ghee", "buy_link": "https://www.amazon.in/s?k=desi+ghee" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "vision problems", "severe swelling", "extreme fatigue"
+    ]
+  },
+  {
+    "condition": "Pimple Dark Spots",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "dark brown marks", "red spots", "uneven skin tone", "flat spots", "slow fading", "sun sensitivity"
+    ],
+    "remedies": [
+      "Lemon + honey", "Turmeric + milk", "Aloe vera", "Rose water + sandalwood", "Sandalwood + nutmeg paste"
+    ],
+    "products": [
+      { "item": "Sandalwood Powder", "buy_link": "https://www.amazon.in/s?k=sandalwood+powder" },
+      { "item": "Aloe Vera", "buy_link": "https://www.amazon.in/s?k=aloe+vera+gel" },
+      { "item": "Honey", "buy_link": "https://www.amazon.in/s?k=honey" }
+    ],
+    "doctor_required": false,
+    "red_flags": []
+  },
+  {
+    "condition": "Tan",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "skin darkening", "uneven tone", "dull skin", "redness", "warm skin", "dryness", "hyperpigmentation"
+    ],
+    "remedies": [
+      "Coffee + curd + besan", "Aloe vera", "Tomato pulp", "Curd + turmeric", "Lemon rub"
+    ],
+    "products": [
+      { "item": "Coffee Powder", "buy_link": "https://www.amazon.in/s?k=coffee+powder" },
+      { "item": "Besan (Gram Flour)", "buy_link": "https://www.amazon.in/s?k=besan" },
+      { "item": "Sunscreen", "buy_link": "https://www.amazon.in/s?k=sunscreen" }
+    ],
+    "doctor_required": false,
+    "red_flags": []
+  },
+  {
+    "condition": "Dry Lips",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "rough lips", "cracking", "peeling", "chapped lips", "redness", "burning", "bleeding"
+    ],
+    "remedies": [
+      "Desi ghee", "Coconut oil", "Honey", "Sugar + honey scrub", "Milk cream"
+    ],
+    "products": [
+      { "item": "Lip Balm", "buy_link": "https://www.amazon.in/s?k=lip+balm" },
+      { "item": "Coconut Oil", "buy_link": "https://www.amazon.in/s?k=coconut+oil" },
+      { "item": "Honey", "buy_link": "https://www.amazon.in/s?k=honey" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "bleeding lips", "infection", "not healing"
+    ]
+  },
+  {
+    "condition": "Wrinkles Under Eyes",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "fine lines", "crow feet", "loose skin", "dry skin", "creases", "darkness"
+    ],
+    "remedies": [
+      "Cold milk pads", "Vitamin E + almond oil", "Aloe vera", "Rosehip oil"
+    ],
+    "products": [
+      { "item": "Vitamin E Capsules", "buy_link": "https://www.amazon.in/s?k=vitamin+e+capsules" },
+      { "item": "Almond Oil", "buy_link": "https://www.amazon.in/s?k=almond+oil" },
+      { "item": "Rosehip Oil", "buy_link": "https://www.amazon.in/s?k=rosehip+oil" }
+    ],
+    "doctor_required": false,
+    "red_flags": [
+      "sudden swelling", "rash"
+    ]
+  },
+  {
+    "condition": "Dandruff",
+    "category": "hair",
+    "severity": "medium",
+    "symptoms": [
+      "white flakes", "itchy scalp", "oily scalp", "redness", "dry scalp", "irritation", "dandruff", "head itching", "scalp itching", "flakes in hair", "hair itching"
+    ],
+    "remedies": [
+      "Lemon + coconut oil", "Curd mask", "Neem water", "Aloe vera", "Egg + curd + lemon"
+    ],
+    "products": [
+      { "item": "Anti-Dandruff Shampoo", "buy_link": "https://www.amazon.in/s?k=anti+dandruff+shampoo" },
+      { "item": "Neem Oil", "buy_link": "https://www.amazon.in/s?k=neem+oil" },
+      { "item": "Aloe Vera Gel", "buy_link": "https://www.amazon.in/s?k=aloe+vera+gel" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "pus", "severe redness", "thick crust"
+    ]
+  },
+  {
+    "condition": "Oily Skin",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "shiny skin", "large pores", "frequent acne", "greasy texture", "blackheads"
+    ],
+    "remedies": [
+      "Multani mitti + rose water", "Aloe vera", "Tomato juice", "Besan + curd", "Besan + lemon"
+    ],
+    "products": [
+      { "item": "Multani Mitti", "buy_link": "https://www.amazon.in/s?k=multani+mitti" },
+      { "item": "Rose Water", "buy_link": "https://www.amazon.in/s?k=rose+water" },
+      { "item": "Oil-Free Face Wash", "buy_link": "https://www.amazon.in/s?k=oil+free+face+wash" }
+    ],
+    "doctor_required": false,
+    "red_flags": [
+      "severe acne", "painful cysts"
+    ]
+  },
+  {
+    "condition": "Dry Skin",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "tight skin", "rough texture", "flaking", "itching", "redness", "cracks"
+    ],
+    "remedies": [
+      "Milk cream", "Aloe vera + glycerin", "Honey + olive oil", "Coconut oil"
+    ],
+    "products": [
+      { "item": "Glycerin", "buy_link": "https://www.amazon.in/s?k=glycerin" },
+      { "item": "Olive Oil", "buy_link": "https://www.amazon.in/s?k=olive+oil" },
+      { "item": "Moisturizing Lotion", "buy_link": "https://www.amazon.in/s?k=moisturizer+for+dry+skin" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "bleeding cracks", "infection"
+    ]
+  },
+  {
+    "condition": "Blackheads",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "black spots", "open pores", "rough skin", "oily skin"
+    ],
+    "remedies": [
+      "Lemon + honey", "Steam facial", "Baking soda", "Oatmeal scrub"
+    ],
+    "products": [
+      { "item": "Blackhead Removal Tool", "buy_link": "https://www.amazon.in/s?k=blackhead+remover" },
+      { "item": "Facial Steamer", "buy_link": "https://www.amazon.in/s?k=facial+steamer" },
+      { "item": "Oatmeal Face Scrub", "buy_link": "https://www.amazon.in/s?k=oatmeal+scrub" }
+    ],
+    "doctor_required": false,
+    "red_flags": [
+      "infection", "pain"
+    ]
+  },
+  {
+    "condition": "Open Pores",
+    "category": "skin",
+    "severity": "low",
+    "symptoms": [
+      "large pores", "oily skin", "uneven texture", "blackheads", "acne"
+    ],
+    "remedies": [
+      "Ice cubes", "Tomato juice", "Egg white mask", "Aloe vera"
+    ],
+    "products": [
+      { "item": "Face Toner", "buy_link": "https://www.amazon.in/s?k=face+toner" },
+      { "item": "Aloe Vera Gel", "buy_link": "https://www.amazon.in/s?k=aloe+vera+gel" },
+      { "item": "Ice Roller", "buy_link": "https://www.amazon.in/s?k=ice+roller+for+face" }
+    ],
+    "doctor_required": false,
+    "red_flags": [
+      "severe acne", "inflammation"
+    ]
+  },
+  {
+    "condition": "Sunburn",
+    "category": "skin",
+    "severity": "medium",
+    "symptoms": [
+      "redness", "pain", "hot skin", "swelling", "peeling", "blisters"
+    ],
+    "remedies": [
+      "Aloe vera", "Cold milk compress", "Cucumber paste", "Coconut oil (after cooling)"
+    ],
+    "products": [
+      { "item": "Aloe Vera Gel", "buy_link": "https://www.amazon.in/s?k=aloe+vera+gel" },
+      { "item": "Sunscreen SPF 50", "buy_link": "https://www.amazon.in/s?k=sunscreen+spf+50" },
+      { "item": "Calamine Lotion", "buy_link": "https://www.amazon.in/s?k=calamine+lotion" }
+    ],
+    "doctor_required": true,
+    "red_flags": [
+      "blisters", "fever", "dehydration"
+    ]
+  }
+]
